@@ -1,0 +1,8 @@
+How is our code from week 3 different?
+In our version of the tic tac game, we have separate classes for the player and the game logic.
+With this structure, we were able to incorporate the principle of the S in SOLID, which
+is single responsibility. We were able to put the game logic in its own class rather than putting
+all the game logic into main. Due to how many classes we had, we were able to write more thorough tests.
+Compared to our previous tic tac tests, we were able to condense similar tests (check for win in columns, rows, etc)
+into one test. However, we feel that this version is worse compared to our older versions. If we forgot even a few
+requirements, the writing of the actual code took longer and required a lot of backtracking.
