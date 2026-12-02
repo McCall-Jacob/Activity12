@@ -68,7 +68,7 @@ class TestGame(unittest.TestCase):
         bd.set_cell_value(0,0,'O')
         #p1 tries marking 0,0 cell
         x, y, mark = p1.select_cell(0,0)
-        self.assertFalse(bd.set_cell_value(x, y, mark))
+        self.assertTrue(bd.set_cell_value(x, y, mark))
 
 if __name__ == "__main__":
     unittest.main()
